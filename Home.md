@@ -4,7 +4,9 @@ Welcome to the node-ottoman wiki!
 
 ### Pre-requisties
 `npm install couchbase`
+
 `npm install node-uuid`
+
 `npm install underscore`
 
 ### Ottoman installation
