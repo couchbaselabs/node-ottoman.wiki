@@ -28,7 +28,7 @@ var User = Ottoman.model('User', {
   'name': 'string',
   'email': 'string'
 }, {
-        bucket: new couchbase.Connection({bucket: 'test'})
+        bucket: new couchbase.Connection({bucket: 'default'})
 });
 
 var test = new User();
