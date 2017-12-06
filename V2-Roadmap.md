@@ -12,15 +12,15 @@
     - Cross-version compatibility tests
 
 ## Improved Website
-  Logo (one exists, maybe need new one)
-  New Layout (in-progress)
-  API Documentation (auto-generated)
-  Content
-  - Landing Page
-    - How to Install
-    - Small Example Code
-  - Guide (started on outline)
-    - ...
+  - Logo (one exists, maybe need new one)
+  - New Layout (in-progress)
+  - API Documentation (auto-generated)
+  - Content
+    - Landing Page
+      - How to Install
+      - Small Example Code
+    - Guide (started on outline)
+      - ...
 ## Improved README.md
   Outline:
   - Intro / Badges / Useful Links
@@ -32,3 +32,9 @@
   - Upgrading from v1
   - Contributing
   - License
+
+## Blog on Ottoman v2
+  - Why Ottoman
+  - Whats Changed
+  - How to get it
+  - How to use it
